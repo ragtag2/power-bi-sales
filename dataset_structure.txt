@@ -1,0 +1,254 @@
+{
+    "dim_campaigns": [
+        {
+            "name": "campaign_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "campaign_id",
+            "type": "String"
+        },
+        {
+            "name": "campaign_name",
+            "type": "String"
+        },
+        {
+            "name": "start_date_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "end_date_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "campaign_budget",
+            "type": "Integer"
+        }
+    ],
+    "dim_customers": [
+        {
+            "name": "customer_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "customer_id",
+            "type": "String"
+        },
+        {
+            "name": "first_name",
+            "type": "String"
+        },
+        {
+            "name": "last_name",
+            "type": "String"
+        },
+        {
+            "name": "email",
+            "type": "String"
+        },
+        {
+            "name": "residential_location",
+            "type": "String"
+        },
+        {
+            "name": "customer_segment",
+            "type": "String"
+        }
+    ],
+    "dim_dates": [
+        {
+            "name": "full_date",
+            "type": "String"
+        },
+        {
+            "name": "date_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "year",
+            "type": "Integer"
+        },
+        {
+            "name": "month",
+            "type": "Integer"
+        },
+        {
+            "name": "day",
+            "type": "Integer"
+        },
+        {
+            "name": "weekday",
+            "type": "Integer"
+        },
+        {
+            "name": "quarter",
+            "type": "Integer"
+        }
+    ],
+    "dim_products": [
+        {
+            "name": "product_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "product_id",
+            "type": "String"
+        },
+        {
+            "name": "product_name",
+            "type": "String"
+        },
+        {
+            "name": "category",
+            "type": "String"
+        },
+        {
+            "name": "brand",
+            "type": "String"
+        },
+        {
+            "name": "origin_location",
+            "type": "String"
+        }
+    ],
+    "dim_salespersons": [
+        {
+            "name": "salesperson_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "salesperson_id",
+            "type": "String"
+        },
+        {
+            "name": "salesperson_name",
+            "type": "String"
+        },
+        {
+            "name": "salesperson_role",
+            "type": "String"
+        }
+    ],
+    "dim_stores": [
+        {
+            "name": "store_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "store_id",
+            "type": "String"
+        },
+        {
+            "name": "store_name",
+            "type": "String"
+        },
+        {
+            "name": "store_type",
+            "type": "String"
+        },
+        {
+            "name": "store_location",
+            "type": "String"
+        },
+        {
+            "name": "store_manager_sk",
+            "type": "Integer"
+        }
+    ],
+    "fact_sales_denormalized": [
+        {
+            "name": "sales_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "sales_id",
+            "type": "String"
+        },
+        {
+            "name": "customer_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "product_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "store_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "salesperson_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "campaign_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "sales_date",
+            "type": "DateTime"
+        },
+        {
+            "name": "total_amount",
+            "type": "Float"
+        },
+        {
+            "name": "customer_segment",
+            "type": "String"
+        },
+        {
+            "name": "category",
+            "type": "String"
+        },
+        {
+            "name": "store_type",
+            "type": "String"
+        },
+        {
+            "name": "store_location",
+            "type": "String"
+        },
+        {
+            "name": "campaign_name",
+            "type": "String"
+        }
+    ],
+    "fact_sales_normalized": [
+        {
+            "name": "sales_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "sales_id",
+            "type": "String"
+        },
+        {
+            "name": "customer_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "product_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "store_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "salesperson_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "campaign_sk",
+            "type": "Integer"
+        },
+        {
+            "name": "sales_date",
+            "type": "DateTime"
+        },
+        {
+            "name": "total_amount",
+            "type": "Float"
+        }
+    ]
+}
